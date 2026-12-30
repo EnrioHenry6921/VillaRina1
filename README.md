@@ -12,15 +12,10 @@ email to `sandraskiljan11@gmail.com`. That email contains an activation link tha
 clicked before any inquiries are delivered.** Submit the form once after deploying, open
 the confirmation email and click the link. Done.
 
-Also update the redirect URL used after a successful submission: in `index.html` and
-`contact.html`, find the hidden input
-
-```html
-<input type="hidden" name="_next" value="https://www.villa-rina.com/thank-you.html">
-```
-
-and replace `https://www.villa-rina.com` with the final deployed domain (the same applies
-to the `<link rel="canonical">` and `og:url` / `og:image` tags in every page's `<head>`).
+The redirect after a successful submission, the `<link rel="canonical">` tags and the
+`og:url` / `og:image` tags currently point to the live Vercel domain,
+`https://villa-rina1.vercel.app`. If a custom domain (for example `villa-rina.com`) is
+attached later, search and replace that URL across the HTML files.
 
 ## Preview locally
 
@@ -44,7 +39,7 @@ The site is plain static files. Deploy the whole folder to:
 - **GitHub Pages:** push to a repository, then Settings → Pages → deploy from branch.
 
 No build command, no environment variables. After deploying, do the FormSubmit
-activation step above and update the `_next` / canonical URLs.
+activation step above; the `_next` / canonical URLs already point to the live domain.
 
 ## Project structure
 
